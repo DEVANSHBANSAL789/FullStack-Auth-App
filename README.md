@@ -66,7 +66,8 @@ fullstack-auth-app/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/fullstack-auth-app.git
+git clone https://github.com/DEVANSHBANSAL789/FullStack-Auth-App.git
+
 cd fullstack-auth-app
 ```
 
