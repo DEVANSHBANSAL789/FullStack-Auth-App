@@ -238,10 +238,17 @@ LOGOUT
 
 ## 📸 Screenshots
 
-> Login / Register Page — dark glassmorphism design with animated card
+### Login Page
+![Login Page](assets/Login.png)
 
-> Dashboard — user management table with stats, search, and pagination
+### Registration Page
+![Registration Page](assets/Registration.png)
 
+### Dashboard Page
+![Dashboard Page](assets/Dashboard.png)
+
+### LocalStorage / User Data
+![LocalStorage Page](assets/LocalStorage.png)
 ---
 
 ## 📄 License
